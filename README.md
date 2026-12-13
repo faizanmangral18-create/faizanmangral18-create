@@ -5,15 +5,15 @@
 I'm a Computer Science student interested in software development, problem-solving, and building practical projects. I'm currently strengthening my programming fundamentals and learning how to build web applications.
 
 ### 🚀 Currently Learning
-- Data Structures and Algorithms with C++
 - JavaScript and React.js
 - Tailwind CSS
 - Backend development and APIs
+- Data Structures and Algorithms with C++
 
 ### 💻 Technologies
 - **Languages:** C++, JavaScript, HTML, CSS
 - **Frontend:** React.js, Tailwind CSS
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub
 
 ### 🎯 Current Goals
 - Build a strong foundation in DSA.
@@ -22,7 +22,8 @@ I'm a Computer Science student interested in software development, problem-solvi
 - Prepare for software development internships.
 
 ### 📫 Connect
-- [GitHub](https://github.com/faizanmangral18-create)
+- [LinkeIn](www.linkedin.com/in/faizan-mangral-0bbab2396)
+  
 
 ---
 *Always learning, building, and improving.*
