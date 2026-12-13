@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Faizan Ahmed Mangral 👋
 
-<!--
-**faizanmangral18-create/faizanmangral18-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science and Engineering Student
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in software development, problem-solving, and building practical projects. I'm currently strengthening my programming fundamentals and learning how to build web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- Data Structures and Algorithms with C++
+- JavaScript and React.js
+- Tailwind CSS
+- Backend development and APIs
+
+### 💻 Technologies
+- **Languages:** C++, JavaScript, HTML, CSS
+- **Frontend:** React.js, Tailwind CSS
+- **Tools:** Git, GitHub, VS Code
+
+### 🎯 Current Goals
+- Build a strong foundation in DSA.
+- Develop practical frontend and full-stack projects.
+- Improve my problem-solving skills.
+- Prepare for software development internships.
+
+### 📫 Connect
+- [GitHub](https://github.com/faizanmangral18-create)
+
+---
+*Always learning, building, and improving.*
